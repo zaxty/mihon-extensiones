@@ -1,5 +1,22 @@
 [
   {
+    "name": "Tachiyomi: Ikigai Mangas",
+    "pkg": "eu.kanade.tachiyomi.extension.es.ikigaimangas",
+    "apk": "tachiyomi-es.ikigaimangas-v1.4.1.apk",
+    "lang": "es",
+    "code": 1,
+    "version": "1.4.1",
+    "nsfw": 1,
+    "sources": [
+      {
+        "name": "Ikigai Mangas",
+        "lang": "es",
+        "id": "3546919326830738510",
+        "baseUrl": "https://visualikigai.cmpunjabrashancard.pk"
+      }
+    ]
+  },
+  {
     "name": "Tachiyomi: LectorXD",
     "pkg": "eu.kanade.tachiyomi.extension.es.lectorxd",
     "apk": "tachiyomi-es.lectorxd-v1.4.1.apk",
