@@ -2,10 +2,10 @@
   {
     "name": "Tachiyomi: Ikigai Mangas",
     "pkg": "eu.kanade.tachiyomi.extension.es.ikigaimangas",
-    "apk": "tachiyomi-es.ikigaimangas-v1.4.1.apk",
+    "apk": "tachiyomi-es.ikigaimangas-v1.4.2.apk",
     "lang": "es",
-    "code": 1,
-    "version": "1.4.1",
+    "code": 2,
+    "version": "1.4.2",
     "nsfw": 1,
     "sources": [
       {
@@ -47,6 +47,23 @@
         "lang": "es",
         "id": "5943212552955476721",
         "baseUrl": "https://manhwaweb.com"
+      }
+    ]
+  },
+  {
+    "name": "Tachiyomi: VCP xxx",
+    "pkg": "eu.kanade.tachiyomi.extension.es.vercomicspornoxxx",
+    "apk": "tachiyomi-es.vercomicspornoxxx-v1.4.1.apk",
+    "lang": "es",
+    "code": 1,
+    "version": "1.4.1",
+    "nsfw": 1,
+    "sources": [
+      {
+        "name": "VCP (.xxx)",
+        "lang": "es",
+        "id": "4299627414344524569",
+        "baseUrl": "https://vercomicsporno.xxx"
       }
     ]
   }
