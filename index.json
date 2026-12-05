@@ -51,6 +51,23 @@
     ]
   },
   {
+    "name": "Tachiyomi: TMOHentai",
+    "pkg": "eu.kanade.tachiyomi.extension.es.tmohentai",
+    "apk": "tachiyomi-es.tmohentai-v1.4.11.apk",
+    "lang": "es",
+    "code": 11,
+    "version": "1.4.11",
+    "nsfw": 1,
+    "sources": [
+      {
+        "name": "TMOHentai",
+        "lang": "es",
+        "id": "8385948079634749158",
+        "baseUrl": "https://tmohentai.app"
+      }
+    ]
+  },
+  {
     "name": "Tachiyomi: VCP xxx",
     "pkg": "eu.kanade.tachiyomi.extension.es.vercomicspornoxxx",
     "apk": "tachiyomi-es.vercomicspornoxxx-v1.4.1.apk",
